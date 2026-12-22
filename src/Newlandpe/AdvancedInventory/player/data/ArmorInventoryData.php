@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\AdvancedInventory\player\data;
+namespace Newlandpe\AdvancedInventory\player\data;
 
-use ChernegaSergiy\AdvancedInventory\utils\InventorySerializer;
+use Newlandpe\AdvancedInventory\utils\InventorySerializer;
 use pocketmine\player\Player;
 
-class PlayerInventoryData implements SavableData {
+class ArmorInventoryData implements SavableData {
 
     private array $inventoryContents = [];
     private static ?InventorySerializer $serializer = null;
@@ -19,11 +19,11 @@ class PlayerInventoryData implements SavableData {
     }
 
     public function load(Player $player): void {
-        $this->inventoryContents = $player->getInventory()->getContents(true);
+        $this->inventoryContents = $player->getArmorInventory()->getContents(true);
     }
 
     public function applyTo(Player $player): void {
-        $player->getInventory()->setContents($this->inventoryContents);
+        $player->getArmorInventory()->setContents($this->inventoryContents);
     }
 
     public function serialize(): array {

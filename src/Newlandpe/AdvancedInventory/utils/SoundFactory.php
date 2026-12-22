@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\AdvancedInventory\utils;
+namespace Newlandpe\AdvancedInventory\utils;
 
 use pocketmine\world\sound\AnvilBreakSound;
 use pocketmine\world\sound\AnvilUseSound;

@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\AdvancedInventory;
+namespace Newlandpe\AdvancedInventory;
 
-use ChernegaSergiy\AdvancedInventory\player\PlayerManager;
+use Newlandpe\AdvancedInventory\player\PlayerManager;
 use pocketmine\plugin\PluginBase;
 use pocketmine\utils\Config;
 

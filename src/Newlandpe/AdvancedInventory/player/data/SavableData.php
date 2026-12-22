@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\AdvancedInventory\player\data;
+namespace Newlandpe\AdvancedInventory\player\data;
 
 use pocketmine\player\Player;
 

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\AdvancedInventory\task;
+namespace Newlandpe\AdvancedInventory\task;
 
 use pocketmine\scheduler\AsyncTask;
 

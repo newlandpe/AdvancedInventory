@@ -2,14 +2,14 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\AdvancedInventory;
+namespace Newlandpe\AdvancedInventory;
 
-use ChernegaSergiy\AdvancedInventory\player\data\ArmorInventoryData;
-use ChernegaSergiy\AdvancedInventory\player\data\EffectsData;
-use ChernegaSergiy\AdvancedInventory\player\data\OffHandInventoryData;
-use ChernegaSergiy\AdvancedInventory\player\data\PlayerInventoryData;
-use ChernegaSergiy\AdvancedInventory\player\PlayerManager;
-use ChernegaSergiy\AdvancedInventory\utils\SoundFactory;
+use Newlandpe\AdvancedInventory\player\data\ArmorInventoryData;
+use Newlandpe\AdvancedInventory\player\data\EffectsData;
+use Newlandpe\AdvancedInventory\player\data\OffHandInventoryData;
+use Newlandpe\AdvancedInventory\player\data\PlayerInventoryData;
+use Newlandpe\AdvancedInventory\player\PlayerManager;
+use Newlandpe\AdvancedInventory\utils\SoundFactory;
 use pocketmine\event\Listener;
 use pocketmine\event\player\PlayerGameModeChangeEvent;
 use pocketmine\event\player\PlayerJoinEvent;
@@ -100,7 +100,7 @@ class PlayerListener implements Listener {
             $toKey = "{$toWorld}_{$toGamemode}_{$type}";
 
             // Save current data
-            /** @var \ChernegaSergiy\AdvancedInventory\player\data\SavableData $currentData */
+            /** @var \Newlandpe\AdvancedInventory\player\data\SavableData $currentData */
             $currentData = new $map['class']();
             $currentData->load($player);
             $session->setData($fromKey, $currentData);

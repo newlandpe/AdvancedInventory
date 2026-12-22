@@ -2,15 +2,15 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\AdvancedInventory\player;
+namespace Newlandpe\AdvancedInventory\player;
 
-use ChernegaSergiy\AdvancedInventory\Main;
-use ChernegaSergiy\AdvancedInventory\player\data\ArmorInventoryData;
-use ChernegaSergiy\AdvancedInventory\player\data\EffectsData;
-use ChernegaSergiy\AdvancedInventory\player\data\OffHandInventoryData;
-use ChernegaSergiy\AdvancedInventory\player\data\PlayerInventoryData;
-use ChernegaSergiy\AdvancedInventory\player\data\SavableData;
-use ChernegaSergiy\AdvancedInventory\task\SavePlayerTask;
+use Newlandpe\AdvancedInventory\Main;
+use Newlandpe\AdvancedInventory\player\data\ArmorInventoryData;
+use Newlandpe\AdvancedInventory\player\data\EffectsData;
+use Newlandpe\AdvancedInventory\player\data\OffHandInventoryData;
+use Newlandpe\AdvancedInventory\player\data\PlayerInventoryData;
+use Newlandpe\AdvancedInventory\player\data\SavableData;
+use Newlandpe\AdvancedInventory\task\SavePlayerTask;
 use pocketmine\player\GameMode;
 use pocketmine\player\Player;
 use pocketmine\utils\Config;

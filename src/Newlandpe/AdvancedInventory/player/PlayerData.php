@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace ChernegaSergiy\AdvancedInventory\player;
+namespace Newlandpe\AdvancedInventory\player;
 
-use ChernegaSergiy\AdvancedInventory\player\data\SavableData;
+use Newlandpe\AdvancedInventory\player\data\SavableData;
 
 class PlayerData {
 
