@@ -4,6 +4,9 @@
 
 AdvancedInventory is a plugin designed to handle inventory splitting mechanics in Minecraft: Bedrock Edition servers. It allows for seamless transition between creative/spectator mode and survival/adventure mode while preserving inventory contents.
 
+> [!IMPORTANT]
+> This plugin targets **PocketMine-MP API `4.0.0`** (`plugin.yml`). It will not load on PocketMine-MP 5.x servers without an update.
+
 ## Features
 
 - **Per-world inventory separation:** Activate inventory separation in specific worlds.
