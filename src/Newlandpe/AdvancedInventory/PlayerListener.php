@@ -100,7 +100,6 @@ class PlayerListener implements Listener {
             $toKey = "{$toWorld}_{$toGamemode}_{$type}";
 
             // Save current data
-            /** @var \Newlandpe\AdvancedInventory\player\data\SavableData $currentData */
             $currentData = new $map['class']();
             $currentData->load($player);
             $session->setData($fromKey, $currentData);
