@@ -9,11 +9,11 @@ AdvancedInventory is a plugin designed to handle inventory splitting mechanics i
 
 ## Features
 
-- **Per-world inventory separation:** Activate inventory separation in specific worlds.
-- **Per-gamemode inventory separation:** Further separate inventories based on gamemode (e.g., creative vs. survival) within enabled worlds.
-- **Configurable default world:** Designate a world to hold the 'global' or 'default' inventory.
-- **Granular separation:** Independently separate the main inventory, armor, off-hand slot, and player effects.
-- **Customizable sounds:** Play a configurable sound upon inventory change.
+- **Per-World Inventory Separation:** Activate inventory separation in specific worlds.
+- **Per-Gamemode Inventory Separation:** Further separate inventories based on gamemode (e.g., creative vs. survival) within enabled worlds.
+- **Configurable Default World:** Designate a world to hold the 'global' or 'default' inventory.
+- **Granular Separation:** Independently separate the main inventory, armor, off-hand slot, and player effects.
+- **Customizable Sounds:** Play a configurable sound upon inventory change.
 
 ## Configuration
 
