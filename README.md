@@ -1,6 +1,6 @@
 # AdvancedInventory
 
-[![Poggit CI](https://poggit.pmmp.io/ci.shield/newlandpe/AdvancedInventory/AdvancedInventory)](https://poggit.pmmp.io/ci/newlandpe/AdvancedInventory/AdvancedInventory)
+[![Build](https://github.com/newlandpe/AdvancedInventory/actions/workflows/build.yml/badge.svg)](https://github.com/newlandpe/AdvancedInventory/actions/workflows/build.yml)
 
 AdvancedInventory is a plugin designed to handle inventory splitting mechanics in Minecraft: Bedrock Edition servers. It allows for seamless transition between creative/spectator mode and survival/adventure mode while preserving inventory contents.
 
