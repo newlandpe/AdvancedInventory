@@ -12,6 +12,7 @@ use pocketmine\world\sound\EnderChestCloseSound;
 use pocketmine\world\sound\EnderChestOpenSound;
 use pocketmine\world\sound\ExplodeSound;
 use pocketmine\world\sound\GhastShootSound;
+use pocketmine\world\sound\NoteInstrument;
 use pocketmine\world\sound\NoteSound;
 use pocketmine\world\sound\PopSound;
 use pocketmine\world\sound\Sound;
@@ -31,7 +32,7 @@ final class SoundFactory {
             "ender_chest_close" => new EnderChestCloseSound(),
             "explode" => new ExplodeSound(),
             "ghast_shoot" => new GhastShootSound(),
-            "note" => new NoteSound(0, 1),
+            "note" => new NoteSound(NoteInstrument::PIANO(), 1),
             "xp_collect" => new XpCollectSound(),
             "xp_levelup" => new XpLevelUpSound(1),
             default => null,
