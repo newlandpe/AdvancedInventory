@@ -71,7 +71,7 @@ class PlayerManager {
             $serializedData[$key] = $savableData->serialize();
         }
 
-        $data = json_encode($serializedData, JSON_PRETTY_PRINT | JSON_BIGINT_AS_STRING | JSON_INVALID_UTF8_SUBSTITUTE);
+        $data = json_encode($serializedData, JSON_PRETTY_PRINT | JSON_INVALID_UTF8_SUBSTITUTE);
 
         if ($async) {
             $this->plugin->getServer()->getAsyncPool()->submitTask(new SavePlayerTask($player->getName(), $this->plugin->getDataFolder(), $data));
