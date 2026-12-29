@@ -1,6 +1,4 @@
-<img src=".github/logo.png" align="right" width="128" alt="AdvancedInventory logo">
-
-# AdvancedInventory
+# <img src=".github/logo.png" align="right" width="128" alt="AdvancedInventory logo">AdvancedInventory
 
 [![Build](https://github.com/newlandpe/AdvancedInventory/actions/workflows/build.yml/badge.svg)](https://github.com/newlandpe/AdvancedInventory/actions/workflows/build.yml)
 
